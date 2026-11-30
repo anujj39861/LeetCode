@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/anujj39861/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anujj39861/LeetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/anujj39861/LeetCode/tree/master/0326-power-of-three) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anujj39861/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anujj39861/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anujj39861/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Binary Search
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/anujj39861/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anujj39861/LeetCode/tree/master/0268-missing-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anujj39861/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Linked List
 |  |
 | ------- |
