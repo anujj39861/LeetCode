@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/anujj39861/LeetCode/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/anujj39861/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anujj39861/LeetCode/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anujj39861/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anujj39861/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/anujj39861/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anujj39861/LeetCode/tree/master/0268-missing-number) |
 ## Linked List
 |  |
@@ -268,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anujj39861/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/anujj39861/LeetCode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
